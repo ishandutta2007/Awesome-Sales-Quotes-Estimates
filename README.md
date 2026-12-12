@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Sales-Quotes-Estimates/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Sales-Quotes-Estimates?style=social" alt="GitHub stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Sales-Quotes-Estimates/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Sales-Quotes-Estimates?style=social" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -64,42 +64,42 @@ Sorted by **Company Size (Revenue / Valuation)** descending:
 
 ## 💻 Open-Source GitHub Projects
 
-Sorted by **GitHub Stars** descending:
+Sorted by **GitHub_Stars** descending:
 
-- **[Twenty CRM (`twentyhq/twenty`)](https://github.com/twentyhq/twenty)** [![GitHub stars](https://img.shields.io/github/stars/twentyhq/twenty?style=social&color=white)](https://github.com/twentyhq/twenty/stargazers)  
+- **[Twenty CRM (`twentyhq/twenty`)](https://github.com/twentyhq/twenty)** [![GitHub_Stars](https://img.shields.io/github/stars/twentyhq/twenty?style=social&color=white)](https://github.com/twentyhq/twenty/stargazers)  
   Modern, extensible open-source CRM enabling sales teams to track deal pipelines, custom pricing objects, and automated quote generation workflows.
 
-- **[Odoo (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite featuring a rich interactive Quotation Builder, optional add-on products, online e-signatures, Stripe/Adyen deposit payments, and product configurators.
 
-- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Comprehensive open-source ERP offering structured Quotations, multi-currency price lists, promotional discount rules, Customer Portal approvals, and seamless Sales Order conversion.
 
-- **[DocuSeal (`docusealco/docuseal`)](https://github.com/docusealco/docuseal)** [![GitHub stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
+- **[DocuSeal (`docusealco/docuseal`)](https://github.com/docusealco/docuseal)** [![GitHub_Stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
   Leading open-source document signing and fillable PDF platform (PandaDoc/DocuSign alternative) ideal for self-hosting interactive sales proposals, SOWs, and order forms.
 
-- **[Documenso (`documenso/documenso`)](https://github.com/documenso/documenso)** [![GitHub stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
+- **[Documenso (`documenso/documenso`)](https://github.com/documenso/documenso)** [![GitHub_Stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
   Open-source digital signature infrastructure providing cryptographic audit trails, reusable proposal templates, and multi-party signing workflows.
 
-- **[Invoice Ninja (`invoiceninja/invoiceninja`)](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+- **[Invoice Ninja (`invoiceninja/invoiceninja`)](https://github.com/invoiceninja/invoiceninja)** [![GitHub_Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
   Flagship open-source quoting, proposals, invoicing, and client portal platform supporting branded quote approvals, e-signatures, deposits, and one-click quote-to-invoice conversion.
 
-- **[Crater (`crater-invoice/crater`)](https://github.com/crater-invoice/crater)** [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers)  
+- **[Crater (`crater-invoice/crater`)](https://github.com/crater-invoice/crater)** [![GitHub_Stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers)  
   Self-hosted open-source web and mobile estimates and invoicing application tailored for freelancers and agencies with clean PDF exports and tax tracking.
 
-- **[Dolibarr ERP & CRM (`Dolibarr/dolibarr`)](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
+- **[Dolibarr ERP & CRM (`Dolibarr/dolibarr`)](https://github.com/Dolibarr/dolibarr)** [![GitHub_Stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
   All-in-one open-source ERP and CRM for SMBs featuring dedicated Commercial Proposals (Devis), online customer signature acceptance, margin calculation, and PDF templates.
 
-- **[SuiteCRM (`salesagility/SuiteCRM`)](https://github.com/salesagility/SuiteCRM)** [![GitHub stars](https://img.shields.io/github/stars/salesagility/SuiteCRM?style=social&color=white)](https://github.com/salesagility/SuiteCRM/stargazers)  
+- **[SuiteCRM (`salesagility/SuiteCRM`)](https://github.com/salesagility/SuiteCRM)** [![GitHub_Stars](https://img.shields.io/github/stars/salesagility/SuiteCRM?style=social&color=white)](https://github.com/salesagility/SuiteCRM/stargazers)  
   Enterprise-ready open-source CRM featuring full Quote-to-Invoice pipelines, product bundles, tiered pricing, PDF template editors, and approval workflows.
 
-- **[EspoCRM (`espocrm/espocrm`)](https://github.com/espocrm/espocrm)** [![GitHub stars](https://img.shields.io/github/stars/espocrm/espocrm?style=social&color=white)](https://github.com/espocrm/espocrm/stargazers)  
+- **[EspoCRM (`espocrm/espocrm`)](https://github.com/espocrm/espocrm)** [![GitHub_Stars](https://img.shields.io/github/stars/espocrm/espocrm?style=social&color=white)](https://github.com/espocrm/espocrm/stargazers)  
   Fast, extensible open-source CRM with built-in Quotes, Product Catalogs, Tax/Discount line items, customizable PDF templates, and customer portal sharing.
 
-- **[InvoicePlane (`InvoicePlane/InvoicePlane`)](https://github.com/InvoicePlane/InvoicePlane)** [![GitHub stars](https://img.shields.io/github/stars/InvoicePlane/InvoicePlane?style=social&color=white)](https://github.com/InvoicePlane/InvoicePlane/stargazers)  
+- **[InvoicePlane (`InvoicePlane/InvoicePlane`)](https://github.com/InvoicePlane/InvoicePlane)** [![GitHub_Stars](https://img.shields.io/github/stars/InvoicePlane/InvoicePlane?style=social&color=white)](https://github.com/InvoicePlane/InvoicePlane/stargazers)  
   Self-hosted open-source application for managing client quotes, itemized estimates, invoices, and payments with customizable HTML/PDF templates.
 
-- **[SolidInvoice (`SolidInvoice/SolidInvoice`)](https://github.com/SolidInvoice/SolidInvoice)** [![GitHub stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers)  
+- **[SolidInvoice (`SolidInvoice/SolidInvoice`)](https://github.com/SolidInvoice/SolidInvoice)** [![GitHub_Stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers)  
   Simple, modern open-source invoicing and quoting solution built for small businesses and freelancers with client portals, quote-to-invoice conversion, and payment gateway integrations.
 
 ---
@@ -121,3 +121,12 @@ If you found this curated list helpful:
 - 📢 **Share** it with your sales, RevOps, or engineering team
 
 ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Sales-Quotes-Estimates&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Sales-Quotes-Estimates_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Sales-Quotes-Estimates_growth.svg">
+  </picture>
+</a>
